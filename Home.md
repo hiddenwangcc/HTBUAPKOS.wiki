@@ -1,1 +1,1 @@
-Welcome to the HTBUAPKOS wiki!
+欢迎来到《当Geeker爱上输出》项目Wiki，相关内容请查看右侧内容列表。
